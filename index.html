@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سماء وعاهد | ملحمة الحب الأبدي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;700&family=Great+Vibes&family=Cairo:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="matrix-canvas"></canvas>
+    <canvas id="petals-canvas"></canvas>
+
+    <div class="loader-wrapper">
+        <div class="heart-loader"></div>
+    </div>
+
+    <div class="background-container">
+        <div class="bg-image"></div>
+        <div class="overlay"></div>
+    </div>
+
+    <div class="main-viewport">
+        <main class="content-wrapper">
+            <div id="magic-card" class="hero-card glass">
+                
+                <!-- Step 1: Invitation -->
+                <div id="gift-container" class="gift-container">
+                    <h2 class="epic-title">إلى ملكة قلبي.. سماء</h2>
+                    <div class="gift-box-wrapper">
+                        <button id="open-flower-btn" class="magical-btn-epic">
+                            <span class="glow-layer"></span>
+                            <span class="text-layer">افتحي عالمنا السحري</span>
+                            <span class="icon-layer">🌹</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 2: The Reveal -->
+                <div id="reveal-container" class="reveal-container hidden">
+                    <div class="flower-heart-combo">
+                        <!-- Redesigned Realistic Rose -->
+                        <div class="rose-wrapper">
+                            <svg class="complex-rose" viewBox="0 0 100 100">
+                                <defs>
+                                    <radialGradient id="grad1" cx="50%" cy="50%" r="50%">
+                                        <stop offset="0%" style="stop-color:#ff4d6d;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#800e13;stop-opacity:1" />
+                                    </radialGradient>
+                                </defs>
+                                <g class="rose-petals-group">
+                                    <path class="petal p1" d="M50 50 Q70 10 90 50 T50 90 T10 50 T30 10 Z" fill="url(#grad1)" />
+                                    <path class="petal p2" d="M50 50 Q80 20 80 80 T50 90 T20 80 T20 20 Z" fill="url(#grad1)" />
+                                    <path class="petal p3" d="M50 50 Q50 0 90 30 T70 100 T10 70 T30 0 Z" fill="url(#grad1)" />
+                                    <path class="petal p4" d="M50 50 Q100 50 50 100 T0 50 T50 0 Z" fill="url(#grad1)" />
+                                </g>
+                                <circle cx="50" cy="50" r="4" fill="#ffd700" />
+                            </svg>
+                        </div>
+
+                        <div class="eternal-heart-wrapper">
+                            <svg class="eternal-heart" viewBox="0 0 100 100">
+                                <path d="M50 85 L44 79 C18 55 2 40 2 24 C2 12 11 3 23 3 C29 3 36 6 40 12 C44 6 51 3 57 3 C69 3 78 12 78 24 C78 40 62 55 36 79 L30 85" fill="none" stroke="#ffd700" stroke-width="0.5" class="heart-path" />
+                            </svg>
+                            <div class="names-overlay">
+                                <span class="n-samaa">سماء</span>
+                                <span class="n-and">❤</span>
+                                <span class="n-ahed">عاهد</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="message-engine-epic">
+                        <p id="active-message" class="message-text">أنتِ الكود الذي لا يخطئ، والنبض الذي لا يهدأ..</p>
+                        <div class="action-buttons">
+                            <button id="next-phrase-btn" class="btn-luxury">كلمات حب</button>
+                            <button id="story-btn" class="btn-luxury-gold">حكايتنا</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Story Modal -->
+    <div id="story-modal" class="story-modal hidden">
+        <div class="story-content-epic glass">
+            <button id="close-story" class="close-btn-epic">&times;</button>
+            <div class="story-layout">
+                <div class="visual-gallery">
+                    <div id="story-slider" class="epic-slider">
+                        <img src="assets/story.png" class="story-slide active">
+                        <img src="assets/stage1.png" class="story-slide">
+                        <img src="assets/stage2.png" class="story-slide">
+                        <img src="assets/stage3.png" class="story-slide">
+                        <img src="assets/stage4.png" class="story-slide">
+                    </div>
+                </div>
+                <div class="narrative-side">
+                    <h2 class="narrative-title">وفاء المبرمج لسمائه</h2>
+                    <div id="story-typewriter" class="narrative-body"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="particles-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
